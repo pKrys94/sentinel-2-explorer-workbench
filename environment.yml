@@ -1,0 +1,22 @@
+name: sentinel2-workbench
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.4
+  - openeo=0.53.0
+  - pystac-client=0.9.1
+  - rasterio=1.5.2
+  - pyproj=3.8.0
+  - pandas
+  - xarray
+  - rioxarray
+  - geopandas
+  - shapely
+  - matplotlib
+  - requests
+  - scipy
+  - scikit-image
+  - scikit-learn
+  - jupyterlab
+  - ipykernel

@@ -1,0 +1,19 @@
+# Recommended on Windows: create environment.yml with conda-forge instead.
+# This list is for a clean pip virtual environment; do not install it into a Conda GIS environment.
+openeo==0.53.0
+pystac-client==0.9.1
+numpy==2.5.4
+pandas>=2.2
+xarray>=2024.1
+rasterio==1.5.2
+rioxarray>=0.18
+geopandas>=1.0
+shapely>=2.0
+pyproj==3.8.0
+matplotlib>=3.8
+requests>=2.31
+scipy>=1.13
+scikit-image>=0.24
+scikit-learn>=1.5
+jupyterlab>=4.0
+ipykernel>=6.29
